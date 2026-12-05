@@ -9,7 +9,10 @@ This is a personal SQL project exploring sweet shop sales data, primarily focusi
 - Visual Studio Code – development environment
 
 ## Dataset
-The project uses a practice dataset containing 1,000 sales records. The original dataset is not included in this repository.
+A practice dataset containing 1,000 sales records was used in this project. The original dataset is not included in this repository.
+
+## Data Preparation
+Python's built-in CSV and SQLite libraries were used to prepare the sales data, convert currency and percentage values into numeric formats, and import the records into an SQLite database.
 
 ## SQL Skills
 The project covers 20 SQL challenges, including:
