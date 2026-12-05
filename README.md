@@ -1,4 +1,4 @@
-# sweet-shop-sales-analysis
+# Sweet-Shop-Sales-Analysis
 
 ## Project Overview
 This is a personal SQL project exploring sweet shop sales data, primarily focusing on analysing sales performance, product trends and shop-level revenue.
@@ -11,7 +11,7 @@ This is a personal SQL project exploring sweet shop sales data, primarily focusi
 ## Dataset
 The project uses a practice dataset containing 1,000 sales records. The original dataset is not included in this repository.
 
-## Analysis and SQL Skills
+## SQL Skills
 The project covers 20 SQL challenges, including:
 
 - Data filtering and sorting
